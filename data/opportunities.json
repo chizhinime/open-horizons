@@ -1,0 +1,53 @@
+[
+  {
+    "id": "sample-global-scholars",
+    "title": "Global Scholars Award (Sample)",
+    "organization": "Open Horizons Demo",
+    "category": "scholarship",
+    "destination": "Multiple countries",
+    "level": "Graduate / postgraduate",
+    "funding": "fully-funded",
+    "flight": "unspecified",
+    "accommodation": "unspecified",
+    "stipend": "unspecified",
+    "deadline": "Not specified",
+    "description": "This fictional sample demonstrates how a scholarship listing will appear. It is not a real award or open application.",
+    "eligibility": "Demo content only.",
+    "officialUrl": "",
+    "sample": true
+  },
+  {
+    "id": "sample-research-internship",
+    "title": "International Research Internship (Sample)",
+    "organization": "Open Horizons Demo",
+    "category": "internship",
+    "destination": "Europe",
+    "level": "Undergraduate / graduate",
+    "funding": "paid",
+    "flight": "unspecified",
+    "accommodation": "unspecified",
+    "stipend": "unspecified",
+    "deadline": "Not specified",
+    "description": "A fictional preview listing used to demonstrate the directory layout. No real programme is being advertised.",
+    "eligibility": "Demo content only.",
+    "officialUrl": "",
+    "sample": true
+  },
+  {
+    "id": "sample-youth-fellowship",
+    "title": "Youth Leadership Fellowship (Sample)",
+    "organization": "Open Horizons Demo",
+    "category": "fellowship",
+    "destination": "Global / hybrid",
+    "level": "Young professionals",
+    "funding": "partial",
+    "flight": "unspecified",
+    "accommodation": "unspecified",
+    "stipend": "unspecified",
+    "deadline": "Not specified",
+    "description": "A fictional sample card to preview the fellowship category and funding fields.",
+    "eligibility": "Demo content only.",
+    "officialUrl": "",
+    "sample": true
+  }
+]
